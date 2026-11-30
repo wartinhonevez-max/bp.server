@@ -1,0 +1,15 @@
+{
+  "name": "battle-privs",
+  "version": "14.0.0",
+  "description": "Battle Privs - multiplayer online em tempo real",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
